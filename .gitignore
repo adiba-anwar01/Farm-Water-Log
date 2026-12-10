@@ -1,0 +1,15 @@
+# Node
+node_modules/
+dist/
+
+# SQLite database (created on first run)
+*.db
+
+# Environment files
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
